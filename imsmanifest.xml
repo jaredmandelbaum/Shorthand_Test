@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+  <manifest identifier="shorthand.jenna&apos;sdemo.q58MYze7JT" version="1"
+          xmlns="http://www.imsglobal.org/xsd/imscp_v1p1"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3"
+          xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3"
+          xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3"
+          xmlns:imsss="http://www.imsglobal.org/xsd/imsss"
+          xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1
+                              http://www.adlnet.org/xsd/adlcp_v1p3
+                              http://www.adlnet.org/xsd/adlseq_v1p3
+                              http://www.adlnet.org/xsd/adlnav_v1p3
+                              http://www.imsglobal.org/xsd/imsss">                              
+    <metadata>
+      <schema>ADL SCORM</schema>
+      <schemaversion>1.2</schemaversion>
+    </metadata>
+    <!-- There is just one organization. The organization contains just one item.-->
+    <organizations default="Jenna&apos;s Demo">
+      <organization identifier="Jenna&apos;s Demo">
+        <title> (COPY)</title>
+        <item identifier="q58MYze7JT" identifierref="q58MYze7JT">
+          <title> (COPY)</title>
+        </item>
+      </organization>
+    </organizations>
+    <resources>
+      <resource identifier="q58MYze7JT" type="webcontent" adlcp:scormtype="sco" href="index.html"><file href="/local_cache/publish/LMxAiB/article.html"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_Bd.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_Bd.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_BdIt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_BdIt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_ExBd.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_ExBd.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_ExBdIt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_ExBdIt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_It.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_It.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_Lt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_Lt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_LtIt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_LtIt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_Md.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_Md.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_MdIt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_MdIt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_Rg.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSans_W_Rg.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSansCd_W_Bd.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSansCd_W_Bd.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSansCd_W_Rg.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSansCd_W_Rg.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_Bd.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_Bd.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_BdIt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_BdIt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_ExBd.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_ExBd.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_ExBdIt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_ExBdIt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_It.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_It.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_Lt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_Lt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_LtIt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_LtIt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_Md.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_Md.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_MdIt.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_MdIt.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_Rg.woff"/>
+<file href="/local_cache/publish/LMxAiB/assets/BBCReithSerif_W_Rg.woff2"/>
+<file href="/local_cache/publish/LMxAiB/assets/contents.svg"/>
+<file href="/local_cache/publish/LMxAiB/assets/favicon.png"/>
+<file href="/local_cache/publish/LMxAiB/assets/logo-news.svg"/>
+<file href="/local_cache/publish/LMxAiB/assets/logo.png"/>
+<file href="/local_cache/publish/LMxAiB/assets/thumb.png"/>
+<file href="/local_cache/publish/LMxAiB/envelope.js"/>
+<file href="/local_cache/publish/LMxAiB/envelope.json"/>
+<file href="/local_cache/publish/LMxAiB/head.html"/>
+<file href="/local_cache/publish/LMxAiB/index.html"/>
+<file href="/local_cache/publish/LMxAiB/static/chart.436717.min.js"/>
+<file href="/local_cache/publish/LMxAiB/static/footer.436717.min.js"/>
+<file href="/local_cache/publish/LMxAiB/static/head.436717.min.js"/>
+<file href="/local_cache/publish/LMxAiB/static/project.436717.min.js"/>
+<file href="/local_cache/publish/LMxAiB/static/scrollpoints.436717.min.js"/>
+<file href="/local_cache/publish/LMxAiB/static/story.436717.min.js"/>
+<file href="/local_cache/publish/LMxAiB/static/story3d.436717.min.js"/>
+<file href="/local_cache/publish/LMxAiB/static/styles.436717.min.css"/>
+<file href="/local_cache/publish/LMxAiB/story.json"/>
+<file href="/local_cache/publish/LMxAiB/theme.min.css"/>
+     
+      </resource>
+	  </resources>
+  </manifest>
